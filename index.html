@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>INVERSE ORDINALS ($PIX01) — Multi-Chain Executable Pixel Protocol on Base</title>
+  <meta name="description" content="Ordinals put images on-chain. Inverse Ordinals ($PIX01) puts compression-resistant Base, Solana, BSC & Ethereum protocols inside every image on X." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="INVERSE ORDINALS ($PIX01) — Executable Pixel Protocol" />
+  <meta property="og:description" content="Embed X-compression-resistant swap intents, cryptographic EIP-191/Ed25519 wallet proofs, and x402 AI directives invisibly inside ordinary images. 100% local in Chrome." />
+  <meta property="og:url" content="https://tomatogaga.github.io/" />
+  <meta property="og:image" content="https://tomatogaga.github.io/static/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="INVERSE ORDINALS ($PIX01) — Executable Pixel Protocol" />
+  <meta name="twitter:description" content="Ordinals put images on-chain. Inverse Ordinals puts Base, Solana, BSC & ETH protocols inside every image." />
+  <meta name="twitter:image" content="https://tomatogaga.github.io/static/og-card.png" />
+  <link rel="icon" type="image/svg+xml" href="./static/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./static/css/studio.css?v=20261218" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="brand-text">
+          <span class="brand-title">INVERSE ORDINALS</span>
+          <span class="brand-sub">PIX-01 OPEN PROTOCOL · BASE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workbench">Pixel Studio</a>
+        <a href="#decoder-panel">Decoder</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <button type="button" class="nav-link-btn" id="nav-rfc-btn">RFC-001</button>
+        <a href="./live.html" id="nav-live-link" target="_blank" rel="noopener">24/7 Live</a>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="status-pill" id="top-status-pill">
+          <span class="status-dot"></span>
+          <span id="top-status-text">PRE-LAUNCH · BASE O1</span>
+        </div>
+        <a class="topbar-x-link" id="topbar-x-link" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Follow on X">𝕏</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top-row">
+        <div class="hero-kicker">MULTI-CHAIN EXECUTABLE PIXEL STANDARD · BASE · SOL · BSC · ETH</div>
+        <div class="ca-bar" id="ca-bar">
+          <span class="ca-tag" id="ca-symbol">$PIX01 CA</span>
+          <span class="ca-value" id="ca-value">PRE-LAUNCH · BASE O1 STANDBY</span>
+          <button type="button" class="ca-copy-btn" id="btn-copy-ca" disabled>COPY</button>
+        </div>
+      </div>
+
+      <h1>
+        <span class="muted-line">Ordinals put images on-chain.</span><br />
+        Inverse Ordinals puts <span class="serif-accent">protocols</span> inside every image.
+      </h1>
+      <p class="hero-desc">
+        Inscribe compression-resistant multi-chain swap intents, anti-Photoshop EIP-191 &amp; Ed25519 wallet proofs, and x402 AI agent directives invisibly inside ordinary meme pixels. Survives X (Twitter) &amp; Discord JPEG re-encoding with zero metadata. Runs 100% locally in your browser.
+      </p>
+
+      <div class="hero-actions" id="hero-actions">
+        <a class="btn btn-primary" href="#workbench">Open Pixel Studio</a>
+        <a class="btn btn-secondary" href="#decoder-panel" id="hero-decode-btn">Verify an Image</a>
+        <a class="btn btn-secondary" href="./live.html" id="hero-live-link" target="_blank" rel="noopener">Launch 24/7 Live View ↗</a>
+        <a class="btn btn-emerald" id="hero-buy-btn" href="https://o1.exchange" target="_blank" rel="noopener noreferrer" hidden>Trade $PIX01 on Base o1 ↗</a>
+      </div>
+
+      <!-- 3-Step Visual Compression Survival Pipeline -->
+      <div class="pipeline-strip" aria-label="How PIX-01 survives compression">
+        <div class="pipe-step">
+          <div class="pipe-num">01 / INSCRIBE</div>
+          <div class="pipe-title">64×64 Luminance Modulation</div>
+          <div class="pipe-desc">Encodes 136 payload bytes + 34 GF(256) Reed-Solomon parity bytes with 3× spatial spreading directly into image pixel frequencies.</div>
+        </div>
+        <div class="pipe-step">
+          <div class="pipe-num">02 / SOCIAL CRUSH</div>
+          <div class="pipe-title">Survives X &amp; Discord JPEG</div>
+          <div class="pipe-desc">EXIF &amp; PNG chunks get wiped on upload. PIX-01 lives inside pixel contrast ratios, surviving JPEG Q=65 &amp; 512px downscaling intact.</div>
+        </div>
+        <div class="pipe-step">
+          <div class="pipe-num">03 / HEAL &amp; VERIFY</div>
+          <div class="pipe-title">Auto-Heal + Zero-Custody Action</div>
+          <div class="pipe-desc">Corrects up to 17 corrupted bytes, verifies IEEE CRC-32 &amp; EIP-191/Ed25519 signatures locally, and opens whitelisted routers only.</div>
+        </div>
+      </div>
+
+      <div class="spec-strip">
+        <div class="spec-tile">
+          <div class="spec-tile-label">Wire Standard</div>
+          <div class="spec-tile-val">PIX-01 · RS(170,136)</div>
+        </div>
+        <div class="spec-tile">
+          <div class="spec-tile-label">Verified Survival</div>
+          <div class="spec-tile-val">JPEG Q=65 · 512px</div>
+        </div>
+        <div class="spec-tile">
+          <div class="spec-tile-label">Supported Chains</div>
+          <div class="spec-tile-val">BASE · SOL · BSC · ETH</div>
+        </div>
+        <div class="spec-tile">
+          <div class="spec-tile-label">Security Model</div>
+          <div class="spec-tile-val">4-Action Whitelist · 0 Custody</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Interactive Workbench -->
+  <section class="workbench-section" id="workbench">
+    <div class="container">
+      <div class="mobile-tabs">
+        <button type="button" id="mob-tab-enc" class="active">01 / Encode Studio</button>
+        <button type="button" id="mob-tab-dec">02 / Decode &amp; Verify</button>
+      </div>
+
+      <div class="workbench-grid">
+        <!-- LEFT PANEL: PIX-01 ENCODER STUDIO -->
+        <div class="panel" id="encoder-panel">
+          <div class="panel-head">
+            <h2 class="panel-title">01 / Encode Protocol into Image</h2>
+            <span class="badge badge-ok">LOCAL · 0 GAS</span>
+          </div>
+
+          <!-- Step 1: Canvas -->
+          <div class="step-block">
+            <span class="step-label">1. Select Carrier Image</span>
+            <div class="sample-row">
+              <button type="button" class="sample-btn active" data-sample="./static/samples/genesis_prism.png">
+                <img src="./static/samples/genesis_prism.png" alt="Genesis Prism" />
+                <span>Genesis Prism</span>
+              </button>
+              <button type="button" class="sample-btn" data-sample="./static/samples/cyber_frog.png">
+                <img src="./static/samples/cyber_frog.png" alt="Cyber Frog" />
+                <span>Cyber Frog</span>
+              </button>
+              <button type="button" class="sample-btn" id="enc-upload-trigger">
+                <span>+ Upload Image</span>
+              </button>
+              <input type="file" id="enc-file-input" accept="image/png,image/jpeg,image/webp" hidden />
+            </div>
+          </div>
+
+          <!-- Step 2: Chain (Base default) -->
+          <div class="step-block">
+            <span class="step-label">2. Target Network</span>
+            <div class="pill-group" id="chain-group">
+              <button type="button" class="pill-btn active" data-chain="base">Base</button>
+              <button type="button" class="pill-btn" data-chain="solana">Solana</button>
+              <button type="button" class="pill-btn" data-chain="bsc">BSC</button>
+              <button type="button" class="pill-btn" data-chain="ethereum">Ethereum</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Action -->
+          <div class="step-block">
+            <span class="step-label">3. Whitelisted Protocol Action</span>
+            <div class="pill-group" id="action-group">
+              <button type="button" class="pill-btn active" data-action="SWAP_INTENT">Swap Intent</button>
+              <button type="button" class="pill-btn" data-action="SIGNED_PROOF">Signed Proof</button>
+              <button type="button" class="pill-btn" data-action="TIP_INTENT">Tip Intent</button>
+              <button type="button" class="pill-btn" data-action="AGENT_SKILL">Agent x402</button>
+            </div>
+          </div>
+
+          <!-- Action Forms -->
+          <div id="form-SWAP_INTENT" class="action-form">
+            <div class="field">
+              <label for="swap-ca">Token Contract / Mint Address</label>
+              <input id="swap-ca" class="mono" type="text" value="0x940181a94A35A4569E4529A3CDfB74e38FD98631" placeholder="e.g. 0x940181a94A35A4569E4529A3CDfB74e38FD98631" />
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="swap-amount">Suggested Amount</label>
+                <input id="swap-amount" class="mono" type="number" step="0.01" min="0" value="0.05" />
+              </div>
+              <div class="field">
+                <label for="swap-slippage">Max Slippage (bps)</label>
+                <input id="swap-slippage" class="mono" type="number" min="1" max="5000" value="100" />
+              </div>
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="swap-ticker">Ticker Symbol</label>
+                <input id="swap-ticker" class="mono" type="text" maxlength="16" value="AERO" />
+              </div>
+              <div class="field">
+                <label for="swap-note">Public Intent Note (optional)</label>
+                <input id="swap-note" type="text" maxlength="40" value="PIX-01 Base Linkless Swap" placeholder="Short transparent intent memo" />
+              </div>
+            </div>
+          </div>
+
+          <div id="form-SIGNED_PROOF" class="action-form" hidden>
+            <div class="field">
+              <label for="proof-claim">Cryptographic Claim (max 32B EVM / 22B SOL)</label>
+              <input id="proof-claim" type="text" maxlength="32" value="+420% ON BASE | VERIFIED" placeholder="+420% PnL | VERIFIED" />
+            </div>
+            <div class="proof-sign-bar">
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-sign-wallet">Sign with Connected Wallet</button>
+              <button type="button" class="btn btn-amber btn-sm" id="btn-sign-demo">Generate Local Crypto Proof (Demo Key)</button>
+            </div>
+            <div class="helper-note" id="proof-status-box">Sign a real message via MetaMask/Rabby/Phantom, or generate a flagged ephemeral EIP-191 / Ed25519 Demo Key locally in your browser.</div>
+            <div class="field">
+              <label for="proof-wallet">Signer Wallet</label>
+              <input id="proof-wallet" class="mono" type="text" readonly placeholder="—" />
+            </div>
+            <div class="field">
+              <label for="proof-sig">Cryptographic Signature (Hex)</label>
+              <input id="proof-sig" class="mono" type="text" readonly placeholder="—" />
+            </div>
+          </div>
+
+          <div id="form-TIP_INTENT" class="action-form" hidden>
+            <div class="field">
+              <label for="tip-recipient">Recipient Wallet Address</label>
+              <input id="tip-recipient" class="mono" type="text" value="0x742d35Cc6634C0532925a3b844Bc454e4438f44e" />
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="tip-amount">Suggested Amount</label>
+                <input id="tip-amount" class="mono" type="number" step="0.01" min="0" value="0.05" />
+              </div>
+              <div class="field">
+                <label for="tip-memo">Tip Memo</label>
+                <input id="tip-memo" type="text" maxlength="48" value="Link-free Base pixel tip" placeholder="Thanks for the alpha" />
+              </div>
+            </div>
+          </div>
+
+          <div id="form-AGENT_SKILL" class="action-form" hidden>
+            <div class="field-grid">
+              <div class="field">
+                <label for="agent-proto">Agent Protocol</label>
+                <select id="agent-proto">
+                  <option value="1">x402 HTTP Payment (Base USDC)</option>
+                  <option value="2">MCP Tool Directive</option>
+                  <option value="3">A2A Agent Handoff</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="agent-price">Price (USDC)</label>
+                <input id="agent-price" class="mono" type="number" step="0.001" min="0" value="0.01" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="agent-endpoint">HTTPS / MCP Endpoint</label>
+              <input id="agent-endpoint" class="mono" type="text" value="https://agent.example.com/x402/quote" placeholder="https://agent.example.com/x402/quote" />
+            </div>
+            <div class="field">
+              <label for="agent-tag">Skill Tag</label>
+              <input id="agent-tag" class="mono" type="text" maxlength="24" value="base-x402-quote" />
+            </div>
+          </div>
+
+          <!-- Strength Selector -->
+          <div class="step-block">
+            <span class="step-label">4. Compression Shield Strength</span>
+            <div class="pill-group" id="margin-group">
+              <button type="button" class="pill-btn" data-margin="26">Stealth (M=26)</button>
+              <button type="button" class="pill-btn active" data-margin="30">X-Proof (M=30)</button>
+              <button type="button" class="pill-btn" data-margin="36">Extreme (M=36)</button>
+            </div>
+          </div>
+
+          <div class="helper-note err" id="enc-error-box" hidden></div>
+
+          <button type="button" class="btn btn-primary" style="width: 100%;" id="btn-encode">
+            Inscribe PIX-01 into Pixels
+          </button>
+
+          <!-- Output Preview Stage -->
+          <div class="stage-wrap">
+            <div class="stage-bar">
+              <div class="view-tabs" id="stage-view-tabs">
+                <button type="button" class="active" data-view="encoded">Encoded Output</button>
+                <button type="button" data-view="heatmap">Pixel Wave Map</button>
+                <button type="button" data-view="original">Original</button>
+              </div>
+              <div class="stage-metrics" id="stage-metrics">READY</div>
+            </div>
+
+            <div class="stage-canvas-box">
+              <div class="stage-placeholder" id="stage-placeholder">Select a carrier image and click Inscribe to embed the multi-chain protocol.</div>
+              <canvas id="canvas-encoded"></canvas>
+              <canvas id="canvas-heatmap"></canvas>
+              <canvas id="canvas-original"></canvas>
+            </div>
+
+            <div class="stage-footer">
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-download-png" disabled>Download PNG</button>
+              <button type="button" class="btn btn-amber btn-sm" id="btn-torture" disabled>Run X / Discord JPEG Torture Test</button>
+              <button type="button" class="btn btn-emerald btn-sm" id="btn-send-decoder" disabled>Inspect in Decoder</button>
+            </div>
+          </div>
+
+          <!-- Torture Results -->
+          <div class="torture-box" id="torture-box">
+            <div class="torture-title">Social Compression Destruction Proof (Zero Metadata)</div>
+            <div id="torture-rows"></div>
+          </div>
+        </div>
+
+        <!-- RIGHT PANEL: PIX-01 DECODER & VERIFIER -->
+        <div class="panel" id="decoder-panel">
+          <div class="panel-head">
+            <h2 class="panel-title">02 / Decode &amp; Verify Image</h2>
+            <span class="badge badge-warn">CTRL+V READY</span>
+          </div>
+
+          <span class="step-label">Instant Proof — Decode Real Pre-Compressed X JPEGs</span>
+          <div class="quick-demo-bar">
+            <button type="button" class="quick-demo-btn" id="btn-try-swap-jpg" data-demo-url="./static/samples/demo_swap_x_compressed.jpg">
+              <strong>Try X-Compressed Base Swap</strong>
+              <span>JPEG Q=72 · 720px · Base AERO</span>
+            </button>
+            <button type="button" class="quick-demo-btn" id="btn-try-proof-jpg" data-demo-url="./static/samples/demo_proof_x_compressed.jpg">
+              <strong>Try X-Compressed Base EIP-191</strong>
+              <span>JPEG Q=72 · 720px · Real Crypto Sig</span>
+            </button>
+          </div>
+
+          <div class="dropzone" id="dec-dropzone">
+            <div class="dropzone-title">Drop any PIX-01 image, browse file, or press Ctrl+V</div>
+            <div class="dropzone-sub">Works on compressed JPEGs saved directly from X (Twitter), Discord, Telegram, or WhatsApp. 100% local decoding &amp; crypto verification.</div>
+            <button type="button" class="btn btn-secondary btn-sm" id="dec-browse-btn">Choose Image File</button>
+            <input type="file" id="dec-file-input" accept="image/png,image/jpeg,image/webp" hidden />
+          </div>
+
+          <div class="decode-result" id="decode-result">
+            <div class="helper-note">Waiting for an image. Click either pre-compressed X JPEG above, encode on the left, or paste any image with Ctrl+V.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Protocol Telemetry & Open Ecosystem -->
+  <section class="section-block" id="ecosystem">
+    <div class="container">
+      <div class="section-head">
+        <h2>Live Telemetry &amp; <span class="serif-accent">Transparent</span> Base o1 Engine</h2>
+        <p>Zero fabricated financial numbers. Displays real local session telemetry plus live Base Mainnet RPC &amp; DexScreener pool data automatically once deployed.</p>
+      </div>
+
+      <div class="eco-grid">
+        <div class="eco-card">
+          <small>Deployment State</small>
+          <div style="font-family: var(--font-mono); font-size: 12px; font-weight: 700; line-height: 1.45;" id="eco-mode-text">PRE-LAUNCH STANDBY (Set TOKEN_ADDRESS in config.js to bind live Base contract)</div>
+        </div>
+        <div class="eco-card">
+          <small>Verified Encodes</small>
+          <div class="big-num" id="eco-encodes">0</div>
+        </div>
+        <div class="eco-card">
+          <small>Verified Decodes</small>
+          <div class="big-num" id="eco-decodes">0</div>
+        </div>
+        <div class="eco-card">
+          <small>JPEG Torture Passes</small>
+          <div class="big-num" id="eco-tortures">0</div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-bottom: 28px; padding: 18px 20px;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+          <div>
+            <div style="font-family: var(--font-display); font-weight:800; font-size:14.5px;">Base o1 Launchpad Economics · Transparent 2.5% Buy / 2.5% Sell Protocol Fee</div>
+            <div style="font-size:13px; color:var(--ink-muted); margin-top:3px;">Fair-launched on Base via o1.exchange with permanently locked Uniswap v4 liquidity, 20-second anti-snipe decay, and zero staking lockups.</div>
+          </div>
+          <div id="live-mint-metrics" style="font-family:var(--font-mono); font-size:12px; color:var(--emerald); font-weight:700;">BASE_CONTRACT: UNBOUND (0 FAKE DATA)</div>
+        </div>
+      </div>
+
+      <!-- Developer Open Ecosystem -->
+      <div class="section-head">
+        <h2>Open Protocol <span class="serif-accent">Ecosystem</span></h2>
+        <p>Every artifact ships ready to inspect, install, or plug directly into Base &amp; multi-chain AI agents and wallets.</p>
+      </div>
+      <div class="dev-grid">
+        <div class="dev-card">
+          <div>
+            <h3>RFC-001 Formal Spec</h3>
+            <p>Exact binary wire format, GF(256) RS(170,136) polynomials, 64×64 luminance grid, and strict 4-action security whitelist.</p>
+          </div>
+          <div class="dev-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-open-rfc">Read RFC-001</button>
+          </div>
+        </div>
+
+        <div class="dev-card">
+          <div>
+            <h3>Chrome Extension (x.com)</h3>
+            <p>100% standalone Manifest V3 extension that adds a one-click local PIX-01 decoder &amp; signature verifier to every image on X.</p>
+          </div>
+          <div class="dev-actions">
+            <a class="btn btn-emerald btn-sm" href="./static/downloads/pix01-chrome-extension.zip" download>Download .ZIP</a>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-open-ext-guide">Install Guide</button>
+          </div>
+        </div>
+
+        <div class="dev-card">
+          <div>
+            <h3>Python &amp; Zero-Dep JS SDK</h3>
+            <p>Bit-exact cross-runtime encoder/decoder + client-side EIP-191 &amp; Ed25519 cryptographic verifier with zero external CDN dependencies.</p>
+          </div>
+          <div class="dev-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-open-sdk">View Quickstart</button>
+          </div>
+        </div>
+
+        <div class="dev-card">
+          <div>
+            <h3>AI Agent MCP Server</h3>
+            <p>Standard Model Context Protocol tools allowing Claude Code, Cursor, and Windsurf agents to read/write executable images directly.</p>
+          </div>
+          <div class="dev-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-open-mcp">Copy mcp.json</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Universal Spec & Developer Modal -->
+  <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <strong id="modal-title">RFC-001: PIX-01 Open Protocol Specification</strong>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-close-modal">Close</button>
+      </div>
+      <div class="modal-body" id="modal-body">Loading...</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>INVERSE ORDINALS ($PIX01) · Open Multi-Chain Executable Pixel Protocol on Base · Non-Custodial · MIT License</div>
+      <div class="footer-links">
+        <a href="#workbench">Studio</a>
+        <a href="#decoder-panel">Decoder</a>
+        <a href="./live.html" id="footer-live-link" target="_blank" rel="noopener">24/7 Live</a>
+        <a href="./static/downloads/pix01-chrome-extension.zip" download>Chrome Extension</a>
+        <a href="https://x.com" id="footer-x-link" target="_blank" rel="noopener noreferrer">X (Twitter) ↗</a>
+        <a href="https://basescan.org" id="footer-basescan-link" target="_blank" rel="noopener noreferrer" hidden>BaseScan ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./static/js/config.js?v=20261218"></script>
+  <script type="module" src="./static/js/app.js?v=20261218"></script>
+</body>
+</html>

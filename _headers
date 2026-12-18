@@ -1,0 +1,17 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/static/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/static/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/static/js/config.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/static/samples/*
+  Cache-Control: public, max-age=86400

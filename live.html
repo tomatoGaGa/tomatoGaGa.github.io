@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INVERSE ORDINALS ($PIX01) — 24/7 Base Live Protocol Broadcast</title>
+  <link rel="icon" type="image/svg+xml" href="./static/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #08090c;
+      --panel: #101218;
+      --sub: #0b0d12;
+      --border: #202431;
+      --ink: #f4f5f7;
+      --muted: #8b91a3;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+      --font-serif: "Instrument Serif", Georgia, serif;
+      --font-display: "Plus Jakarta Sans", -apple-system, sans-serif;
+      --font-body: "Inter", -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 14% 0%, rgba(16, 185, 129, 0.08) 0%, transparent 45%),
+        var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 20px 26px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .dot {
+      width: 11px; height: 11px; border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 14px var(--emerald);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.32; } }
+    .brand h1 { font-family: var(--font-display); font-size: 19px; font-weight: 800; margin: 0; letter-spacing: -0.025em; }
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--emerald);
+      border: 1px solid rgba(16,185,129,0.35);
+      background: rgba(16,185,129,0.08);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .controls { display: flex; align-items: center; gap: 10px; }
+    .btn {
+      background: var(--panel);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 14px;
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { border-color: #3a4054; }
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card h2 {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin: 0;
+      text-transform: uppercase;
+    }
+    .hero-line {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin: 0;
+    }
+    .hero-line em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.12em;
+      color: var(--emerald);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .kpi {
+      background: var(--sub);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 14px 16px;
+    }
+    .kpi small { display: block; color: var(--muted); font-size: 10.5px; margin-bottom: 6px; font-family: var(--font-mono); letter-spacing: 0.06em; }
+    .kpi strong { font-family: var(--font-display); font-size: 25px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .visual-showcase {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: auto;
+    }
+    .art-box {
+      background: var(--sub);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 11px;
+      text-align: center;
+    }
+    .art-box img { width: 100%; max-height: 220px; object-fit: cover; border-radius: 9px; }
+    .art-box span { display: block; margin-top: 8px; font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+    .feed {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      overflow-y: auto;
+      max-height: 540px;
+    }
+    .feed-item {
+      background: var(--sub);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11.8px;
+    }
+    .pill-ok { color: var(--emerald); font-weight: 700; }
+    .pill-warn { color: var(--amber); font-weight: 700; }
+    @media (max-width: 900px) {
+      .grid, .kpi-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>INVERSE ORDINALS ($PIX01) · BASE LIVE BROADCAST</h1>
+      <span class="tag" id="live-mode-tag">PRE-LAUNCH · BASE O1</span>
+    </div>
+    <div class="controls">
+      <button class="btn" id="btn-run-cycle">Run Live Crush Proof Now</button>
+      <a class="btn" href="./">← Pixel Studio</a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>PROTOCOL BROADCAST · BASE O1 16:9 OBS MODE</h2>
+      <p class="hero-line">Ordinals put images on-chain. Inverse Ordinals puts <em>protocols</em> inside every image.</p>
+
+      <div class="kpi-grid">
+        <div class="kpi"><small>VERIFIED ENCODES</small><strong id="v-enc">0</strong></div>
+        <div class="kpi"><small>VERIFIED DECODES</small><strong id="v-dec">0</strong></div>
+        <div class="kpi"><small>JPEG Q=65 SURVIVALS</small><strong id="v-tor">0</strong></div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><small>BASE $PIX01 MC</small><strong id="v-mc" style="font-size:20px;">STANDBY</strong></div>
+        <div class="kpi"><small>BASE O1 BUY / SELL FEE</small><strong id="v-fee" style="font-size:20px;">2.5% / 2.5%</strong></div>
+        <div class="kpi"><small>CREATOR WALLET ETH</small><strong id="v-eth" style="font-size:20px;">UNBOUND</strong></div>
+      </div>
+
+      <div class="visual-showcase">
+        <div class="art-box">
+          <img src="./static/samples/genesis_prism.png" alt="Genesis Prism" id="sample-img-0" />
+          <span>GENESIS PRISM · 64×64 FREQ CARRIER</span>
+        </div>
+        <div class="art-box">
+          <img src="./static/samples/cyber_frog.png" alt="Cyber Frog" id="sample-img-1" />
+          <span>CYBER FROG · RS(170,136) X-PROOF</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>REAL-TIME PIX-01 CRYPTO &amp; COMPRESSION STREAM (0 FAKE FINANCIALS)</h2>
+      <div class="feed" id="live-feed"></div>
+    </div>
+  </div>
+
+  <script src="./static/js/config.js?v=20261218"></script>
+  <script type="module">
+    import { encodeImageData, decodeImageData } from "./static/js/pix01.js?v=20261218";
+    import { createLocalDemoSignedProof, verifyLocalSignedProof } from "./static/js/crypto_local.js?v=20261218";
+
+    const CFG = window.PIX01_CONFIG || {};
+    const TELEMETRY_KEY = "pix01_local_telemetry_base_v1";
+    let cycleIdx = 0;
+
+    function esc(s) {
+      return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function loadStore() {
+      try {
+        const d = JSON.parse(localStorage.getItem(TELEMETRY_KEY) || "null");
+        if (d && typeof d.encodes === "number") return d;
+      } catch {}
+      return { encodes: 0, decodes: 0, torture_passes: 0, events: [] };
+    }
+
+    function saveEvent(ev) {
+      const st = loadStore();
+      if (ev.event_type === "ENCODE") st.encodes += 1;
+      if (ev.event_type === "DECODE") st.decodes += 1;
+      if (ev.event_type === "TORTURE_PASS") {
+        st.encodes += 1;
+        st.decodes += 1;
+        st.torture_passes += 1;
+      }
+      st.events.unshift(ev);
+      st.events = st.events.slice(0, 24);
+      try { localStorage.setItem(TELEMETRY_KEY, JSON.stringify(st)); } catch {}
+      renderTelemetry();
+    }
+
+    async function runRealLiveVerificationCycle() {
+      const imgEl = document.getElementById(cycleIdx % 2 === 0 ? "sample-img-0" : "sample-img-1");
+      if (!imgEl || !imgEl.complete || !imgEl.naturalWidth) return;
+
+      const chains = ["base", "solana", "bsc", "ethereum"];
+      const currentIdx = cycleIdx;
+      const chain = chains[currentIdx % chains.length];
+      cycleIdx += 1;
+
+      const c = document.createElement("canvas");
+      c.width = 768;
+      c.height = 768;
+      const ctx = c.getContext("2d", { willReadFrequently: true });
+      ctx.drawImage(imgEl, 0, 0, 768, 768);
+
+      const isProof = Math.floor(currentIdx / chains.length) % 2 === 1;
+      const chainSwapDefaults = {
+        base: {
+          addr: CFG.TOKEN_ADDRESS || "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          ticker: CFG.TOKEN_ADDRESS ? (CFG.TOKEN_SYMBOL || "PIX01").replace(/^\$/, "") : "USDC",
+          amt: 0.05,
+        },
+        solana: { addr: "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", ticker: "USDC", amt: 0.5 },
+        bsc: { addr: "0x55d398326f99059fF775485246999027B3197955", ticker: "USDT", amt: 0.2 },
+        ethereum: { addr: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", ticker: "USDC", amt: 0.05 },
+      };
+      let payload;
+      let action;
+      let demoKey = false;
+      if (isProof) {
+        action = "SIGNED_PROOF";
+        payload = createLocalDemoSignedProof(chain, `LIVE_CYCLE_#${cycleIdx}`);
+        demoKey = true;
+      } else {
+        action = "SWAP_INTENT";
+        const def = chainSwapDefaults[chain];
+        payload = {
+          token_address: def.addr,
+          amount_native: def.amt,
+          slippage_bps: 100,
+          ticker: def.ticker,
+          note: `LIVE#${cycleIdx}`,
+        };
+      }
+
+      const encRes = encodeImageData(ctx.getImageData(0, 0, 768, 768), chain, action, payload, demoKey, 30.0);
+      const outC = document.createElement("canvas");
+      outC.width = 768;
+      outC.height = 768;
+      outC.getContext("2d").putImageData(encRes.encodedImageData, 0, 0);
+
+      const smallC = document.createElement("canvas");
+      smallC.width = 512;
+      smallC.height = 512;
+      smallC.getContext("2d").drawImage(outC, 0, 0, 512, 512);
+      const blob = await new Promise((res) => smallC.toBlob(res, "image/jpeg", 0.65));
+      const url = URL.createObjectURL(blob);
+      const crushed = await new Promise((resolve, reject) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = reject;
+        im.src = url;
+      });
+      URL.revokeObjectURL(url);
+
+      const readC = document.createElement("canvas");
+      readC.width = 512;
+      readC.height = 512;
+      const rCtx = readC.getContext("2d", { willReadFrequently: true });
+      rCtx.drawImage(crushed, 0, 0);
+      const dec = decodeImageData(rCtx.getImageData(0, 0, 512, 512));
+
+      let cryptoTag = "";
+      let verified = true;
+      if (dec.action === "SIGNED_PROOF") {
+        const v = verifyLocalSignedProof(dec.chain_id, dec.payload.wallet, dec.payload.timestamp, dec.payload.claim, dec.payload.signature_hex);
+        verified = v.valid;
+        cryptoTag = v.valid ? " · CRYPTO OK" : " · CRYPTO FAIL";
+      }
+
+      saveEvent({
+        event_type: "TORTURE_PASS",
+        chain: dec.chain,
+        action: dec.action,
+        summary: `${dec.action} survived JPEG Q=65/512px (RS ${dec.telemetry.rs_errors_corrected}/17 B · ${dec.crc32}${cryptoTag})`,
+        verified,
+        created_at: Math.floor(Date.now() / 1000),
+      });
+    }
+
+    function renderTelemetry() {
+      const st = loadStore();
+      document.getElementById("v-enc").textContent = st.encodes;
+      document.getElementById("v-dec").textContent = st.decodes;
+      document.getElementById("v-tor").textContent = st.torture_passes;
+
+      const feedEl = document.getElementById("live-feed");
+      const rows = st.events || [];
+      if (!rows.length) {
+        feedEl.innerHTML = `<div class="feed-item" style="color:var(--muted);">Running first real JPEG Q=65/512px verification cycle...</div>`;
+      } else {
+        feedEl.innerHTML = rows.map((ev) => {
+          const ts = new Date(ev.created_at * 1000).toISOString().slice(11, 19) + " UTC";
+          return `<div class="feed-item">
+            <div>
+              <span class="${ev.verified ? "pill-ok" : "pill-warn"}">[${esc(ev.event_type)}]</span>
+              <strong>${esc(String(ev.chain || "").toUpperCase())}</strong> · ${esc(ev.summary)}
+            </div>
+            <span style="color:var(--muted);flex-shrink:0;">${esc(ts)}</span>
+          </div>`;
+        }).join("");
+      }
+    }
+
+    async function refreshChainMetrics() {
+      const addr = (CFG.TOKEN_ADDRESS || "").trim();
+      const creator = (CFG.CREATOR_WALLET || "").trim();
+      document.getElementById("v-fee").textContent = `${CFG.BUY_TAX_PCT ?? 2.5}% / ${CFG.SELL_TAX_PCT ?? 2.5}%`;
+      if (!addr) {
+        document.getElementById("live-mode-tag").textContent = "PRE-LAUNCH · BASE O1";
+        document.getElementById("v-mc").textContent = "STANDBY";
+      } else {
+        document.getElementById("live-mode-tag").textContent = `BASE LIVE · ${addr.slice(0,8)}...`;
+        try {
+          const r = await fetch(`https://api.dexscreener.com/latest/dex/tokens/${encodeURIComponent(addr)}`);
+          const d = await r.json();
+          const pairs = d?.pairs || [];
+          const basePairs = pairs.filter((p) => String(p.chainId || "").toLowerCase() === "base");
+          const poolList = basePairs.length ? basePairs : pairs;
+          const best = poolList.length
+            ? poolList.reduce((acc, cur) => (Number(cur?.liquidity?.usd || 0) > Number(acc?.liquidity?.usd || 0) ? cur : acc))
+            : null;
+          const mc = Number(best?.fdv || best?.marketCap || 0);
+          if (mc > 0) document.getElementById("v-mc").textContent = `$${Math.round(mc).toLocaleString()}`;
+        } catch {}
+      }
+      if (creator && /^0x[0-9a-fA-F]{40}$/.test(creator)) {
+        try {
+          const r = await fetch((CFG.BASE_RPCS && CFG.BASE_RPCS[0]) || "https://mainnet.base.org", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "eth_getBalance", params: [creator, "latest"] }),
+          });
+          const d = await r.json();
+          if (typeof d?.result === "string" && d.result.startsWith("0x")) {
+            document.getElementById("v-eth").textContent = `${(Number(BigInt(d.result)) / 1e18).toFixed(4)} ETH`;
+          }
+        } catch {}
+      }
+    }
+
+    document.getElementById("btn-run-cycle").addEventListener("click", () => {
+      runRealLiveVerificationCycle().catch(() => {});
+    });
+
+    renderTelemetry();
+    refreshChainMetrics();
+    setTimeout(() => runRealLiveVerificationCycle().catch(() => {}), 900);
+    setInterval(() => runRealLiveVerificationCycle().catch(() => {}), 12000);
+    setInterval(refreshChainMetrics, 15000);
+  </script>
+</body>
+</html>
