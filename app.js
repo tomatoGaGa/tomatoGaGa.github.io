@@ -950,7 +950,7 @@ function openModal(title, htmlBody) {
 async function openRfcModal() {
   openModal("RFC-001: PIX-01 Open Protocol Specification", "<p>Loading RFC-001 specification...</p>");
   try {
-    const staticRes = await fetch("./static/RFC-001-PIX01.md");
+    const staticRes = await fetch("./RFC-001-PIX01.md");
     const md = staticRes.ok ? await staticRes.text() : "";
     $("#modal-body").innerHTML = md ? renderSafeMarkdown(md) : "<p>Unable to load RFC-001.</p>";
   } catch {
@@ -969,14 +969,14 @@ function openExtensionGuideModal() {
       <li style="margin-bottom:8px;">Click <strong>Load unpacked</strong> and select the unzipped folder.</li>
       <li>Open <code>x.com</code> — every image now shows a minimal <strong>PIX-01</strong> badge in the corner for instant 1-click decoding &amp; EIP-191 / Ed25519 verification.</li>
     </ol>
-    <a class="btn btn-emerald btn-sm" href="./static/downloads/pix01-chrome-extension.zip" download>Download pix01-chrome-extension.zip</a>
+    <a class="btn btn-emerald btn-sm" href="./pix01-chrome-extension.zip" download>Download pix01-chrome-extension.zip</a>
     `
   );
 }
 
 function openSdkModal() {
-  const jsSnippet = `import { encodeImageData, decodeImageData } from "./static/js/pix01.js?v=20261218";
-import { verifyLocalSignedProof } from "./static/js/crypto_local.js?v=20261218";
+  const jsSnippet = `import { encodeImageData, decodeImageData } from "./pix01.js?v=20261218";
+import { verifyLocalSignedProof } from "./crypto_local.js?v=20261218";
 
 // Decode any compressed image from X (JPEG Q=72 / 720px)
 const decoded = decodeImageData(ctx.getImageData(0, 0, canvas.width, canvas.height));
@@ -1195,7 +1195,7 @@ function init() {
   });
 
   // Initial load
-  loadImageFromUrl("./static/samples/genesis_prism.png").then(renderOriginalPreview).catch(() => {});
+  loadImageFromUrl("./genesis_prism.png").then(renderOriginalPreview).catch(() => {});
   refreshProtocolStatus();
   setInterval(refreshProtocolStatus, 15000);
 }
