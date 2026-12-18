@@ -17,7 +17,7 @@ window.PIX01_CONFIG = {
   SELL_TAX_PCT: 2.5,
   TOKEN_ADDRESS: "",       // e.g. "0x..." — paste your Base o1 contract address after launch
   CREATOR_WALLET: "",      // optional Base 0x... address for live ETH balance readout
-  X_URL: "https://x.com",  // update to your official X handle before launch
+  X_URL: "https://x.com/PIX01Ordinals",
   GITHUB_URL: "https://github.com/tomatoGaGa/tomatoGaGa.github.io",
   BASE_RPCS: [
     "https://mainnet.base.org",

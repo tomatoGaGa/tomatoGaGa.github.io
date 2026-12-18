@@ -1,7 +1,7 @@
 # RFC-001: PIX-01 — Inverse Ordinals Multi-Chain Executable Pixel Standard
 
-- **Status**: Draft v1.0 (Reference Implementation Verified)
-- **Authors**: Inverse Ordinals Open Protocol Contributors
+- **Status**: Final v1.0 (Live Reference Implementation)
+- **Author**: [@PIX01Ordinals](https://x.com/PIX01Ordinals)
 - **Networks**: Solana (`0x01`), BNB Smart Chain (`0x02`), Base (`0x03`), Ethereum (`0x04`)
 - **License**: MIT / Public Domain Specification
 
